@@ -1,0 +1,26 @@
+{
+  "author": {
+    "name": "Mustafa Morkas"
+  },
+  "description": "Plans five stress tests for an app before real users break it, in plain words: schema, security lockdown, cost, traffic spike, and breakpoint checks, with draft fixes for owner review. Read-only; no tests run on live users.",
+  "displayName": "App Stress Test Checker",
+  "documentationUrl": "https://github.com/mmsample97/app-stress-test-checker",
+  "homepage": "https://github.com/mmsample97/app-stress-test-checker",
+  "keywords": [
+    "stress-test",
+    "load-testing",
+    "security-audit",
+    "schema",
+    "cost",
+    "traffic-spike",
+    "app-audit",
+    "breakpoint"
+  ],
+  "license": "MIT",
+  "name": "m97-app-stress-test-checker",
+  "repository": "https://github.com/mmsample97/app-stress-test-checker",
+  "version": "1.0.0",
+  "privacyPolicyUrl": "https://github.com/mmsample97/app-stress-test-checker#data-handling",
+  "supportUrl": "https://github.com/mmsample97/app-stress-test-checker/issues",
+  "termsOfServiceUrl": "https://github.com/mmsample97/app-stress-test-checker/blob/main/LICENSE"
+}
